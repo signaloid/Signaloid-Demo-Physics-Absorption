@@ -1,0 +1,20 @@
+MinimumCore:
+      Class: C0Pro
+      Microarchitecture: Rome
+      DependencyTracking: Basic
+      MemorySize: 64000
+      Precision: 32
+
+TraceVariables:
+    - File: "main.c"
+      LineNumber: 43
+      Expression: "outputVariables[0]"
+
+BenchmarkingVariables:
+    - VariableName: outputVariables[0]
+      VariableDescription: Absorbed Energy
+      OutputObject: Distribution
+      CommandLineArguments: -S 0
+
+BenchmarkingAllOutputs:
+    - CommandLineArguments: -S 1
